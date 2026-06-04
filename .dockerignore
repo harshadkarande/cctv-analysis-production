@@ -1,0 +1,17 @@
+.venv
+__pycache__
+*.pyc
+
+cctv
+cctv2
+
+logs
+
+*.avi
+*.mp4
+
+store_intelligence.db
+store_intelligence.db-shm
+store_intelligence.db-wal
+
+yolov8n.pt
